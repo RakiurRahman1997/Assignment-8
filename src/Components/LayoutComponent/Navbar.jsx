@@ -54,7 +54,7 @@ const Navbar = () => {
                 <ul className="menu menu-horizontal px-1">{navLinks}</ul>
             </div>
             <div className="navbar-end">
-                <a className="btn bg-gradient-to-tl from-violet-500 to-violet-800 text-white" href="https://github.com/mahafujur-rahman" target="_blank">
+                <a className="btn bg-gradient-to-tl from-violet-500 to-violet-800 text-white" href="https://github.com/RakiurRahman1997" target="_blank">
                     <span className="text-xl "><FaGithub /></span> <span>Contribute</span>
                 </a>
             </div>

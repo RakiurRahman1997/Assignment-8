@@ -6,7 +6,7 @@ AppVerse is a fully responsive React-based web application that allows users to 
 
 ## 🚀 Live Demo
 
-🔗 **Deployed Site:** [Visit AppVerse on Netlify](https://curious-dieffenbachia-311770.netlify.app/)
+🔗 **Deployed Site:** [Visit AppVerse on Netlify]()
 
 ---
 
@@ -105,8 +105,9 @@ AppVerse is a fully responsive React-based web application that allows users to 
 
 ## 🧑Developer
 
-**👤 Md. Mahafujur Rahman**
-💼 [GitHub Profile](https://github.com/mahafujur-rahman)
-📧 [mdmahafujurrahman2040@gmail.com](mailto:mdmahafujurrahman2040@gmail.com)
+**👤 Rakiur Rahman Sagir**
+💼 [GitHub Profile](https://github.com/RakiurRahman1997)
+📧 [rakiurrahman5@gmail.com]
+  (mailto:rakiurrahman5@gmail.com)
 
 ```
